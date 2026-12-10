@@ -1,0 +1,141 @@
+
+  <html>
+<head>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Coral+Pixels&family=Kalnia+Glaze:wght@100..700&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.2/dist/p5.sound.min.js"></script>
+     <script src="sketch.js"></script>
+    
+    
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="utf-8" />
+<style> 
+#panel, #flip {
+  padding: 5px;
+  text-align: center;
+  background-color: #e5eecc;
+}
+
+#panel {
+  padding: 50px;
+  display: none;
+}
+
+div#theDiv {
+    width: 250px;
+    min-height: 180px;
+    margin: 10px;
+    padding: 20px;
+        text-align: center;
+
+    cursor: url(images/cursor.png);
+background: rgba(0, 0, 0, 0.0);
+
+    overflow-wrap: break-word;
+    box-sizing: border-box;
+}
+        
+        p,
+        span {
+            font-size: 16pt;
+        }
+        
+        button {
+            margin: 5pt 5pt 0 0;
+        }
+</style>
+<link rel="stylesheet" type="text/css" href="styles.css">
+	<title>A Little Big Website</title>
+</head>
+<body>
+
+
+
+
+
+  
+<div id="flip" style="background: center/cover url('images/space.jpg');">A little about the site</div>
+<div id="panel" style="background: center/cover url('images/space.jpg'); opacity: 0.6; color: white;">
+  !!Welcome!! <br><br>Here you'll find all about the beloved franchise that is little big planet. 
+  While the franchise did end in 2024, it was a beloved series for many fans with lots of spin off games besides the original like LittleBigPlanet Karting, Run Sackboy! Run!, and Sackboy's Prehistoric Moves, and those are just spin-offs. Below you'll find a little more about the history and the some of the games made within the world of little big planet.</div>
+
+<br>
+<br><br>
+<br><br>
+
+<div class="center">
+        <button id="toggle" class="center">Toggle Slide</button>
+</div>
+  <button id="shortBioButton">Little big planet <br>Games</button>
+
+<button id="longBioButton">Timeline</button>
+  
+<div class="center">
+<div id="theDiv" class="center"> 
+  <div id="bioContainer" class="center">
+       <p>Click on the buttons on the side to check out the timeline and games made.</p> </div>
+  
+</div>
+<div id="content">
+    </div>
+
+
+
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<script> 
+    $(document).ready(function(){
+      $("#flip").click(function(){
+        $("#panel").slideToggle("fast"); // try "slow" 
+      });
+    });
+    </script>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript">
+        $(function() {
+            // Slide an element up
+            $("#slideup").on("click", function() {
+                $("#theDiv").slideUp("normal");
+            });
+
+            // Slide an element down
+            $("#slidedown").on("click", function() {
+                $("#theDiv").slideDown("fast", "swing");
+            });
+
+            // Toggle the slide effect
+            $("#toggle").on("click", function() {
+                $("#theDiv").slideToggle("slow", onToggleFinished);
+            });
+        });
+        //javascript function to be called when the slideToggle is complete
+        function onToggleFinished() {
+            // the value of this is set to the DOM element being animated
+            console.log ("slideToggle complete on: " + this.id);
+        }
+    </script>
+
+   <script type="text/javascript">
+        $("document").ready(function () {
+            $("#shortBioButton").on("click", loadShortBio);
+            $("#longBioButton").on("click", loadLongBio);
+        });
+
+        function loadShortBio() {
+            $("#bioContainer").load("games.html");
+        }
+        function loadLongBio() {
+            $("#bioContainer").load("history.html");
+        }
+    </script>
+
+
+</body>
+</html>

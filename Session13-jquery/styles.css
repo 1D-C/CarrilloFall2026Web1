@@ -1,0 +1,136 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  color:white;
+  cursor: none;
+      font-family: "Press Start 2P", system-ui;
+
+}
+
+/* Google Font */
+.press-start-2p-regular {
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+}
+.right {
+    display: flex;
+    justify-content: right;
+    align-items: right;
+}
+
+/* p5.js background */
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    display: block;
+}
+
+/*
+** Styles used in the jQuery Essential Training course materials
+*/
+
+
+img {
+    max-width: 100%;
+    height: auto;
+margin: 0 auto;
+    padding: 0;
+border-radius: 30px;
+}
+
+#content {
+    margin: 10pt;
+}
+
+#example, #bioContainer {
+background: rgba(0, 0, 0, 0.5);
+  border-radius:30px;
+    font-size:14pt;
+    padding-left: 10pt;
+    padding-right: 10pt;
+    min-height: 200px;
+      text-align: center;
+
+}
+
+.box {
+    border: 1px solid gray;
+    background-color: #b3c8d0;
+    font-size:14pt;
+    padding-left: 10pt;
+    padding-right: 10pt;
+    min-height: 200px;
+    width: 300px;
+}
+
+.box p {
+    margin: 0 1pt 0 2pt
+}
+
+.smallbox {
+    border: 1px solid gray;
+    background-color: #b3c8d0;
+    font-size:14pt;
+    padding-left: 10pt;
+    padding-right: 10pt;
+    margin-bottom: 10pt;
+    margin-right: 0pt;
+    margin-left: 0pt;
+    min-height: 150px;
+    width: 200px;
+  
+}
+
+.inline {
+    display: inline-block;
+}
+
+code {
+    background-color: #e8e8e8;
+    border: 1px solid #a8a8a8;
+    border-radius: 3px;
+    padding: 1pt 2pt;
+    margin: 2pt;
+    font-family: "source-code-pro", Consolas, monospace;
+    font-size: .9em;
+}
+
+li {
+    line-height: 1.3em;
+    margin-bottom: .3em;
+}
+
+button {
+    font-size: 14pt;
+  padding:4px;
+    margin: 18px;
+ background: rgba(0, 0, 0, 0.5);
+  border-radius:222px;
+  color:white;
+}
+
+#eventDetails {
+    border: 1px solid #aaa;
+    margin-top: 8pt;
+    padding: 2pt;
+  
+}
+
+.lineitem {
+    width: 120px;
+    display: inline-block
+}
